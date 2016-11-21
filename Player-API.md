@@ -1,16 +1,16 @@
 # Player(to make a player)-derived from character
 
-## constructor(name, description, maxHealth, health, toHit, dmg, ac)
+## Constructor(name, description, maxHealth, health, toHit, dmg, ac)
 ### *dmg is damage
 ### *ac is armor class
 ### *all arguments are optional
 
-## variables:
+## Variables:
 ### weapons-the weapons the player can hold
 ### mainHand-holds a weapon object
 ### offHand-holds a weapon object if weapon in main hand is one handed and the object in this hand is also.
 
-## functions:
+## Functions:
 ### get and set mainHand() and offHand()
 ### getWeapons(weapon[])- returns an array in the given address of an array
 ### printInventory()-prints the inventory of the character to the console
