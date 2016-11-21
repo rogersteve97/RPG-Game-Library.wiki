@@ -2,4 +2,4 @@
 
 # For all types derived from character
 ## [Character](https://github.com/rogersteve97/RPG-Game-Library/wiki/Character-API)
-## -[Player](https://github.com/rogersteve97/RPG-Game-Library/wiki/Player-API)
+-[Player](https://github.com/rogersteve97/RPG-Game-Library/wiki/Player-API)
