@@ -1,6 +1,6 @@
 # weapon(derivided from item(gets all items variables and functions)):
 ## constructor(name, description, value, damageIncrease, durability, oneHanded)
-*all fields are optional incase an array is wanted to be made but they are expected if use is wanted
+*all fields are optional
 
 ## variables:
 ### dmgIncrease-this is the amount of damage increase the players damage recieves
