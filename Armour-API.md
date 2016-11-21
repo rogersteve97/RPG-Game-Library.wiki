@@ -1,4 +1,4 @@
-# Armor(derived for item):
+# Armour(derived for item):
 ## constructor(name, description, value, acIncrease, durability, place)
 *all fields are optional
 
