@@ -3,10 +3,10 @@
 *all fields are optional
 
 ## variables:
-### acIncrease-the additional amount given to a characters ac
-### durability-howlong it lasts (int)
-### place-the place on the body it goes
+* acIncrease-the additional amount given to a characters ac
+* durability-howlong it lasts (int)
+* place-the place on the body it goes
 
 ## functions:
-### get and set all variables
-### a()-for virtual-don't worry about it
+* get and set all variables
+* a()-for virtual-don't worry about it
