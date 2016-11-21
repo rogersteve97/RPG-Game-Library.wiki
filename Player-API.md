@@ -1,6 +1,8 @@
 # Player(to make a player)-derived from character
 
-## constructor(name, description, maxHealth, health, toHit, dmg(damage), ac(armor class))
+## constructor(name, description, maxHealth, health, toHit, dmg, ac)
+### dmg is damage
+### ac is armor class
 ### *all are optional arguments accept name
 
 ## variables:
