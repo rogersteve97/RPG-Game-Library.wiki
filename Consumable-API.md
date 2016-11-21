@@ -7,4 +7,4 @@
 
 ## functions:
 ### get and set for the change variable
-### use(&target, type)-this takes in a target presented as an address and a type(eg.potion.use(player, "health");) the type option is any of the character variables
+### use(&target, type)-this takes in a target presented as an address and a type(eg.potion.use(&player, "health");) the type option is any of the character variables
