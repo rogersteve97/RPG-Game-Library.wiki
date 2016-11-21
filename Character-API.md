@@ -1,4 +1,4 @@
-# character-
+# Character-
 
 ## Variables-
 ### name-the name of the character
