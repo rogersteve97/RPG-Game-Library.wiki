@@ -7,4 +7,4 @@
 ##For all types derived from items
 ### [Item](https://github.com/rogersteve97/RPG-Game-Library/wiki/Items-API)
 -[Weapon](https://github.com/rogersteve97/RPG-Game-Library/wiki/Weapon-API)
--
+-[Armor](https://github.com/rogersteve97/RPG-Game-Library/wiki/Armour-API)
