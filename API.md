@@ -3,3 +3,7 @@
 ## For all types derived from character
 ### [Character](https://github.com/rogersteve97/RPG-Game-Library/wiki/Character-API)
 -[Player](https://github.com/rogersteve97/RPG-Game-Library/wiki/Player-API)
+
+##for all types derived from items
+### [Item](https://github.com/rogersteve97/RPG-Game-Library/wiki/Items-API)
+-
