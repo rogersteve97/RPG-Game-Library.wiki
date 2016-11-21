@@ -1,6 +1,6 @@
 # Armour(derived for item):
 ## constructor(name, description, value, acIncrease, durability, place)
-*all fields are optional
+* all fields are optional
 
 ## variables:
 * acIncrease-the additional amount given to a characters ac
