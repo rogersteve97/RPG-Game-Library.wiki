@@ -3,7 +3,7 @@
 ## constructor(name, description, maxHealth, health, toHit, dmg, ac)
 ### *dmg is damage
 ### *ac is armor class
-### *all are optional arguments accept name
+### *all arguments are optional
 
 ## variables:
 ### weapons-the weapons the player can hold
