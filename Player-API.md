@@ -1,9 +1,9 @@
 # Player(to make a player)-derived from character
 
 ## Constructor(name, description, maxHealth, health, toHit, dmg, ac)
-*dmg is damage
-*ac is armor class
-*all arguments are optional
+* dmg is damage
+* ac is armor class
+* all arguments are optional
 
 ## Variables:
 ### weapons-the weapons the player can hold
