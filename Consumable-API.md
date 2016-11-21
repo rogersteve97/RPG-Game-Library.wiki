@@ -1,4 +1,4 @@
-# consumable(derived from item(gets all items variables and functions)):
+# Consumable(derived from item)
 ## constructor(name, description, value, change)
 * all optional
 
